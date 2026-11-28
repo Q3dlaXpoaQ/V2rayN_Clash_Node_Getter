@@ -38,38 +38,45 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: 🇨🇦CA加拿大丨yoyapai.com
-  network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
+- name: 🇹🇼TW台湾丨yoyapai.com
+  password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  servername: docs.microsoft.com
   skip-cert-verify: false
-  sni: xstack.mahanfixe.workers.dev
-  tls: false
-  type: vless
-  udp: true
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  ws-opts:
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: /xiron
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: workspace6c036b2914c6
-  name: ❓未知丨yoyapai.com
-  network: grpc
-  port: 8443
-  reality-opts:
-    public-key: dPnrpjfG_vzjH20n0W7qNbWB5-dMxNSjeo2BpIsrXAE
-    short-id: bca958b54462eba5
-  server: 85.14.243.91
-  servername: edge-7577e858223c.eu-cdn539.com
-  skip-cert-verify: false
-  sni: edge-7577e858223c.eu-cdn539.com
+  sni: docs.microsoft.com
   tls: true
-  type: vless
+  type: anytls
   udp: true
-  uuid: e75ad2eb-6c1f-45ce-8023-f5f10875df66
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE德国丨yoyapai.com
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.128.109
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇭🇰HK香港丨yoyapai.com
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  servername: docs.microsoft.com
+  skip-cert-verify: false
+  sni: docs.microsoft.com
+  tls: true
+  type: anytls
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: ❓未知丨yoyapai.com
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.128.109
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇬🇧GB英国丨yoyapai.com
@@ -86,39 +93,56 @@ proxies:
   udp: true
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - client-fingerprint: chrome
-  grpc-opts: {}
-  name: ❓未知丨yoyapai.com (2)
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: 2l0y-Mp5wtklY4jS6KOee3eq2XdWiXYqOxzrOi_CeB4
-    short-id: ea322b8b5b015812
-  server: 185.86.145.78
-  servername: emberworks.cloud
-  skip-cert-verify: false
-  sni: emberworks.cloud
-  tls: true
-  type: vless
-  udp: true
-  uuid: 88e79aa6-f431-4453-8dcc-652a0c747198
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ❓未知丨yoyapai.com (3)
+  name: 🇬🇧GB英国丨yoyapai.com (2)
   port: 443
   reality-opts:
-    public-key: A97fxYOlZFXzk9At5tXIU9PuCdvF42o0JQdovTq0wi8
-    short-id: 2958ac91fd7d96
-  server: 201.58.134.155
-  servername: mena-images.shop.samsung.com
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: 4ff31b18d1bd8227
+  server: 2.26.251.236
+  servername: mental-deprivation.ru
   skip-cert-verify: false
-  sni: mena-images.shop.samsung.com
+  sni: mental-deprivation.ru
   tls: true
   type: vless
   udp: true
-  uuid: 1ab3c7c3-e1cf-4a20-bd19-ea9041e5518b
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (2)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇩🇪DE德国丨yoyapai.com
+  name: 🇩🇪DE德国丨yoyapai.com (2)
+  port: 443
+  reality-opts:
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: 4ff31b18d1bd8227
+  server: 2.26.251.236
+  servername: mental-deprivation.ru
+  skip-cert-verify: false
+  sni: mental-deprivation.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (3)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE德国丨yoyapai.com (3)
   port: 443
   reality-opts:
     public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
@@ -141,34 +165,16 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇳🇱NL荷兰丨yoyapai.com
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇮🇹IT意大利丨yoyapai.com
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (2)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (5)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE德国丨yoyapai.com (2)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -177,19 +183,19 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (3)
+  name: 🇮🇹IT意大利丨yoyapai.com (2)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.90
+  server: 202.50.253.81
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (6)
+  name: 🇮🇹IT意大利丨yoyapai.com (3)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.27
+  server: 202.50.253.36
   skip-cert-verify: false
   tls: false
   type: ss
@@ -204,7 +210,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪DE德国丨yoyapai.com (3)
+  name: 🇩🇪DE德国丨yoyapai.com (4)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -212,35 +218,29 @@ proxies:
   tls: false
   type: ss
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇬🇧GB英国丨yoyapai.com (2)
-  port: 443
-  reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: 4ff31b18d1bd8227
-  server: 2.26.251.236
-  servername: mental-deprivation.ru
-  skip-cert-verify: false
-  sni: mental-deprivation.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (5)
+  name: ❓未知丨yoyapai.com (5)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.27
+  server: 202.50.253.81
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (6)
+  name: 🇮🇹IT意大利丨yoyapai.com (5)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.90
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (6)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
   skip-cert-verify: false
   tls: false
   type: ss
@@ -249,7 +249,25 @@ proxies:
   name: ❓未知丨yoyapai.com (7)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (6)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (7)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
   skip-cert-verify: false
   tls: false
   type: ss
@@ -263,59 +281,11 @@ proxies:
   tls: false
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇬🇧GB英国丨yoyapai.com (3)
-  port: 443
-  reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: 4ff31b18d1bd8227
-  server: 2.26.251.236
-  servername: mental-deprivation.ru
-  skip-cert-verify: false
-  sni: mental-deprivation.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - cipher: aes-256-gcm
   name: ❓未知丨yoyapai.com (9)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.54
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (10)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: ❓未知丨yoyapai.com (11)
-  network: ws
-  port: 443
-  server: 199.232.78.120
-  servername: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-  sni: cdn.akamai.steamstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
-  ws-opts:
-    headers:
-      Host: ushetzijji.global.ssl.fastly.net.
-    path: /
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (7)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
+  server: 202.50.253.45
   skip-cert-verify: false
   tls: false
   type: ss
@@ -324,40 +294,16 @@ proxies:
   name: 🇮🇹IT意大利丨yoyapai.com (8)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.45
+  server: 202.50.253.90
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (12)
+  name: ❓未知丨yoyapai.com (10)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE德国丨yoyapai.com (4)
-  port: 443
-  reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: 4ff31b18d1bd8227
-  server: 2.26.251.236
-  servername: mental-deprivation.ru
-  skip-cert-verify: false
-  sni: mental-deprivation.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (13)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
+  server: 202.50.253.90
   skip-cert-verify: false
   tls: false
   type: ss
@@ -366,210 +312,13 @@ proxies:
   name: 🇮🇹IT意大利丨yoyapai.com (9)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: ❓未知丨yoyapai.com (14)
-  network: xhttp
-  port: 8443
-  reality-opts:
-    public-key: _LNT4Kf7pPmeEBAnmJ7xsBu3y6Kih0Ew9AFVoDa3QSg
-  server: 80.96.108.29
-  servername: md.gorobsub.com
-  skip-cert-verify: false
-  sni: md.gorobsub.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 11512726-b692-406f-ab49-7b28f44a8294
-  xhttp-opts:
-    mode: auto
-    path: /ae1b809ceb77
-- alpn:
-  - h2
-  - http/1.1
-  - h3
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: Aparat-stream
-  name: 🇦🇪AE阿联酋丨yoyapai.com
-  network: grpc
-  port: 9990
-  server: ide.vipvirtualnet.eu
-  servername: ide.vipvirtualnet.eu
-  skip-cert-verify: false
-  sni: ide.vipvirtualnet.eu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 89573ddc-bc74-49d3-a1bf-96c293d07cea
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (15)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (10)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (16)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (17)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 202.50.253.99
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (18)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (11)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (19)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (20)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (21)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (22)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (23)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (24)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE德国丨yoyapai.com (5)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (12)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (13)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (25)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (26)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (27)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (14)
+  name: ❓未知丨yoyapai.com (11)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -587,16 +336,25 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (15)
+  name: ❓未知丨yoyapai.com (12)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.99
+  server: 202.50.253.36
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (16)
+  name: ❓未知丨yoyapai.com (13)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (14)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -605,10 +363,235 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (28)
+  name: ❓未知丨yoyapai.com (15)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (10)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (16)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (11)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (17)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (18)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (12)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇩🇪DE德国丨yoyapai.com (5)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (19)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (20)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (21)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (13)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (14)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (15)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (22)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (23)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (16)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (17)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇩🇪DE德国丨yoyapai.com (6)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (18)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (24)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (25)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (26)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (27)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (28)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (19)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
   skip-cert-verify: false
   tls: false
   type: ss
@@ -623,28 +606,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (17)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: ❓未知丨yoyapai.com (30)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.45
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (18)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
+  server: 202.50.253.27
   skip-cert-verify: false
   tls: false
   type: ss
@@ -653,7 +618,25 @@ proxies:
   name: ❓未知丨yoyapai.com (31)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.99
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (20)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT意大利丨yoyapai.com (21)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
   skip-cert-verify: false
   tls: false
   type: ss
@@ -662,11 +645,53 @@ proxies:
   name: ❓未知丨yoyapai.com (32)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.18
+  server: 202.50.253.72
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: ❓未知丨yoyapai.com (33)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  name: 🇳🇱NL荷兰丨yoyapai.com (2)
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  server: 196.245.52.183
+  servername: e60833x.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: e60833x.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xhttp-opts:
+    mode: auto
+    path: /d20896a4ce30
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇬🇧GB英国丨yoyapai.com (3)
+  port: 443
+  reality-opts:
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: 4ff31b18d1bd8227
+  server: 2.26.251.236
+  servername: mental-deprivation.ru
+  skip-cert-verify: false
+  sni: mental-deprivation.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - client-fingerprint: chrome
   name: FR法國丨yoyapai.com
   network: ws
@@ -757,7 +782,7 @@ proxies:
   udp: true
   ws-opts:
     path: /assignment
-- name: ❓未知丨yoyapai.com (33)
+- name: ❓未知丨yoyapai.com (34)
   network: ws
   password: humanity
   port: 443
@@ -800,7 +825,7 @@ proxies:
     path: /assignment
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: 🇩🇪DE德国丨yoyapai.com (6)
+  name: 🇩🇪DE德国丨yoyapai.com (7)
   port: 443
   reality-opts:
     public-key: b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI
@@ -815,7 +840,7 @@ proxies:
   uuid: 423b1d79-08c4-403f-9d5e-c541f791b55f
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: 🇩🇪DE德国丨yoyapai.com (7)
+  name: 🇩🇪DE德国丨yoyapai.com (8)
   port: 443
   reality-opts:
     public-key: b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI
@@ -830,7 +855,7 @@ proxies:
   uuid: 423b1d79-08c4-403f-9d5e-c541f791b55f
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: 🇳🇱NL荷兰丨yoyapai.com
+  name: 🇳🇱NL荷兰丨yoyapai.com (3)
   port: 443
   reality-opts:
     public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
@@ -845,7 +870,7 @@ proxies:
   uuid: 85fe968d-fbb5-40dc-8422-30635eccb149
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇳🇱NL荷兰丨yoyapai.com (2)
+  name: 🇳🇱NL荷兰丨yoyapai.com (4)
   port: 443
   reality-opts:
     public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
@@ -894,7 +919,7 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: ❓未知丨yoyapai.com (34)
+  name: ❓未知丨yoyapai.com (35)
   network: xhttp
   port: 443
   server: dey.lnmarketplace.net
@@ -912,7 +937,7 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: firefox
-  name: 🇳🇱NL荷兰丨yoyapai.com (3)
+  name: 🇳🇱NL荷兰丨yoyapai.com (5)
   network: xhttp
   port: 443
   server: dey.lnmarketplace.net
@@ -929,7 +954,7 @@ proxies:
     path: /kavir
 - alpn:
   - h2
-  name: 🇳🇱NL荷兰丨yoyapai.com (4)
+  name: 🇳🇱NL荷兰丨yoyapai.com (6)
   network: xhttp
   port: 443
   server: dey.lnmarketplace.net
@@ -1115,7 +1140,7 @@ proxies:
     headers:
       Host: d2e1v87ko56lyw.cloudfront.net:assets.opensignal.com
     path: /
-- name: 🇭🇰HK香港丨yoyapai.com
+- name: 🇭🇰HK香港丨yoyapai.com (2)
   network: ws
   port: 80
   server: 91.193.58.209
@@ -1128,7 +1153,7 @@ proxies:
     headers:
       Host: twilight-poetry-2bfe.218-699.workers.dev
     path: /pyip=Telegram-WangCai2🇨🇳
-- name: 🇭🇰HK香港丨yoyapai.com (2)
+- name: 🇭🇰HK香港丨yoyapai.com (3)
   network: ws
   port: 80
   server: 91.193.58.197
@@ -1141,7 +1166,7 @@ proxies:
     headers:
       Host: twilight-poetry-2bfe.218-699.workers.dev
     path: /pyip=Telegram-WangCai2🇨🇳
-- name: 🇭🇰HK香港丨yoyapai.com (3)
+- name: 🇭🇰HK香港丨yoyapai.com (4)
   network: ws
   port: 80
   server: 91.193.58.179
@@ -1155,6 +1180,21 @@ proxies:
       Host: twilight-poetry-2bfe.218-699.workers.dev
     path: /pyip=Telegram-WangCai2🇨🇳
 - name: 🇯🇵JP日本節點丨yoyapai.com
+  network: ws
+  port: 443
+  server: 89.125.244.28
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  sni: notls.lukongtou.eu.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  ws-opts:
+    headers:
+      Host: notls.lukongtou.eu.org
+    path: Telegram-WangCai2🇨🇳
+- name: 🇯🇵JP日本節點丨yoyapai.com (2)
   network: ws
   port: 443
   server: 154.197.88.253
@@ -1172,7 +1212,7 @@ proxies:
 - name: 🇭🇰HK香港節點丨yoyapai.com
   network: ws
   port: 443
-  server: 91.193.58.141
+  server: 91.193.58.93
   servername: jamph131-1228.pages.dev
   skip-cert-verify: false
   sni: jamph131-1228.pages.dev
@@ -1185,6 +1225,36 @@ proxies:
       Host: jamph131-1228.pages.dev
     path: Telegram-WangCai2🇨🇳
 - name: 🇭🇰HK香港節點丨yoyapai.com (2)
+  network: ws
+  port: 443
+  server: 91.193.58.195
+  servername: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  sni: jamph131-1228.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  ws-opts:
+    headers:
+      Host: jamph131-1228.pages.dev
+    path: Telegram-WangCai2🇨🇳
+- name: 🇭🇰HK香港節點丨yoyapai.com (3)
+  network: ws
+  port: 443
+  server: 91.193.58.141
+  servername: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  sni: jamph131-1228.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  ws-opts:
+    headers:
+      Host: jamph131-1228.pages.dev
+    path: Telegram-WangCai2🇨🇳
+- name: 🇭🇰HK香港節點丨yoyapai.com (4)
   network: ws
   port: 443
   server: 91.193.58.117
@@ -1273,7 +1343,7 @@ proxies:
   type: vless
   udp: true
   uuid: 11e57eeb-ffdf-4983-a9fa-ad352dea7253
-- name: 🇭🇰HK香港節點丨yoyapai.com (3)
+- name: 🇭🇰HK香港節點丨yoyapai.com (5)
   network: ws
   port: 80
   server: 91.193.58.93
@@ -1301,6 +1371,39 @@ proxies:
     headers:
       Host: ajax.microsoft.com
     path: /hls/cctv5phd.m3u8
+- client-fingerprint: chrome
+  name: 🇩🇪德國丨yoyapai.com
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: D2SXHZRRYM0WcFChGWd57XB-U73aIsGfMpe2-Gq5XSs
+  server: 170.168.97.3
+  servername: download.nvidia.com
+  skip-cert-verify: false
+  sni: download.nvidia.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e243126-4a2a-84b6-782a-73b14797fb5f
+  xhttp-opts:
+    mode: auto
+    path: /
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: TunService
+  name: 🇹🇷土耳其丨yoyapai.com
+  network: grpc
+  port: 8443
+  reality-opts:
+    public-key: D2SXHZRRYM0WcFChGWd57XB-U73aIsGfMpe2-Gq5XSs
+  server: 170.168.97.3
+  servername: download.nvidia.com
+  skip-cert-verify: false
+  sni: download.nvidia.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e243126-4a2a-84b6-782a-73b14797fb5f
 - cipher: aes-256-gcm
   name: 🇷🇺_RU俄羅斯丨yoyapai.com
   password: 895b4b796a357570
@@ -1383,6 +1486,15 @@ proxies:
   type: vless
   udp: true
   uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
+- client-fingerprint: chrome
+  name: 🇮🇷 伊朗丨yoyapai.com
+  port: 2090
+  server: fn.fifapes.monster
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: eab915bc-d2df-73d1-47d0-6eb240497055
 - name: 🇨🇦加拿大丨yoyapai.com
   network: ws
   port: 2052
@@ -1410,6 +1522,51 @@ proxies:
     headers:
       Host: worker3.gigak25604.workers.dev
     path: /eyJqdW5rIjoiQXoydFJwaWM0WSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  port: 443
+  server: 138.124.100.128
+  servername: ee4.fast-connect-service.site
+  skip-cert-verify: false
+  sni: ee4.fast-connect-service.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: '8033102198'
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇨🇿 捷克丨yoyapai.com
+  port: 1337
+  reality-opts:
+    public-key: 8ik0rnxTlrrGfJaQnmLnUXpY0DSm_xohbJGvmfrbMSA
+    short-id: 459193ba
+  server: 195.133.35.75
+  servername: czh.xanka.best
+  skip-cert-verify: false
+  sni: czh.xanka.best
+  tls: true
+  type: vless
+  udp: true
+  uuid: db9a9b0f-fd4c-404b-9437-16e567544665
+- client-fingerprint: chrome
+  name: 🇹🇭TH泰國丨yoyapai.com
+  network: ws
+  port: 443
+  server: www.true.th
+  servername: d1yxsk0zprgivr.cloudfront.net
+  skip-cert-verify: false
+  sni: d1yxsk0zprgivr.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7ce54bb3-d612-4aa7-be08-089d3c461d53
+  ws-opts:
+    headers:
+      Host: d1yxsk0zprgivr.cloudfront.net
+    path: /
 - client-fingerprint: chrome
   name: 🇹🇭 Thailand泰国丨yoyapai.com
   network: ws
@@ -1437,7 +1594,7 @@ proxies:
     headers:
       Host: holy-breeze-0bac.47-dec.workers.dev
     path: /pyip=Telegram🇨🇳++
-- name: ❓未知丨yoyapai.com (35)
+- name: ❓未知丨yoyapai.com (36)
   network: ws
   port: 80
   server: 91.206.71.8
@@ -1463,6 +1620,54 @@ proxies:
     headers:
       Host: icy-darkness-8ff1.farzambia12mo.workers.dev
     path: /eyJqdW5rIjoiUEVTdDRlR2hhc0JuYyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ
+- name: 🇮🇷IR伊朗丨yoyapai.com
+  network: ws
+  password: humanity
+  port: 40443
+  server: 2.144.21.112
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇷🇺RU俄罗斯丨yoyapai.com
+  port: 2027
+  reality-opts:
+    public-key: ISa-DZOI4LRRb9DHMFYm5oFqBXDjYzz0hVWUfWvzLmo
+    short-id: dc8109baf0f607ea
+  server: 78.159.247.253
+  servername: storage.yandex.net
+  skip-cert-verify: false
+  sni: storage.yandex.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 851ed0d8-a37b-452d-8ef2-5b6c2d28a060
+- client-fingerprint: firefox
+  name: 🇺🇸US美国丨yoyapai.com (2)
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: XBBVeMURFu7jmYJ9MZwjEWgfQlGTnRs0B5So5Fy7jWs
+    short-id: 137531892b6dce83
+  server: 165.231.150.12
+  servername: obrienteamnissan.com
+  skip-cert-verify: false
+  sni: obrienteamnissan.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fbd1bcab-3480-4344-b3da-ae42d728ef51
+  xhttp-opts:
+    mode: auto
+    path: /
 - client-fingerprint: safari
   name: 🇹🇭TH泰国丨yoyapai.com
   network: ws
@@ -1490,7 +1695,7 @@ proxies:
     headers:
       Host: round-haze-8783.294.workers.dev
     path: /pyip=Telegram🇨🇳 @WangCai2
-- name: ❓未知丨yoyapai.com (36)
+- name: ❓未知丨yoyapai.com (37)
   network: ws
   port: 80
   server: 108.162.198.178
@@ -1585,7 +1790,7 @@ proxies:
     headers:
       Host: d7pu5mzr9c4b0.cloudfront.net
     path: /htun
-- name: ❓未知丨yoyapai.com (37)
+- name: ❓未知丨yoyapai.com (38)
   network: ws
   port: 443
   server: 199.232.78.120
@@ -1602,7 +1807,7 @@ proxies:
     path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ❓未知丨yoyapai.com (38)
+  name: ❓未知丨yoyapai.com (39)
   port: 443
   reality-opts:
     public-key: ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE
@@ -1617,7 +1822,7 @@ proxies:
   uuid: 664f65f4-33b3-43a3-b9e5-68192d1d428e
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: ❓未知丨yoyapai.com (39)
+  name: ❓未知丨yoyapai.com (40)
   port: 443
   reality-opts:
     public-key: ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE
@@ -1632,7 +1837,7 @@ proxies:
   uuid: 664f65f4-33b3-43a3-b9e5-68192d1d428e
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ❓未知丨yoyapai.com (40)
+  name: ❓未知丨yoyapai.com (41)
   port: 443
   reality-opts:
     public-key: ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE
@@ -1663,7 +1868,7 @@ proxies:
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: ru-api
-  name: 🇷🇺RU俄罗斯丨yoyapai.com
+  name: 🇷🇺RU俄罗斯丨yoyapai.com (2)
   network: grpc
   port: 443
   reality-opts:
@@ -1710,7 +1915,7 @@ proxies:
     mode: stream-one
     path: /kavir
 - client-fingerprint: chrome
-  name: 🇩🇪DE德国丨yoyapai.com (8)
+  name: 🇩🇪DE德国丨yoyapai.com (9)
   network: xhttp
   port: 443
   server: dey.lnmarketplace.net
@@ -1865,7 +2070,7 @@ proxies:
     headers:
       Host: notls.lukongtou.eu.org
     path: Telegram-WangCai2🇨🇳
-- name: 🇭🇰HK香港丨yoyapai.com (4)
+- name: 🇭🇰HK香港丨yoyapai.com (5)
   network: ws
   port: 80
   server: 91.193.58.243
@@ -1878,7 +2083,7 @@ proxies:
     headers:
       Host: twilight-poetry-2bfe.218-699.workers.dev
     path: /pyip=Telegram-WangCai2🇨🇳
-- name: 🇭🇰HK香港丨yoyapai.com (5)
+- name: 🇭🇰HK香港丨yoyapai.com (6)
   network: ws
   port: 80
   server: 91.193.58.246
@@ -1906,7 +2111,7 @@ proxies:
     headers:
       Host: blackshadow.dpdns.org
     path: /195.123.218.174-443
-- name: 🇭🇰HK香港節點丨yoyapai.com (4)
+- name: 🇭🇰HK香港節點丨yoyapai.com (6)
   network: ws
   port: 80
   server: 91.193.58.92
@@ -2014,7 +2219,7 @@ proxies:
   type: vless
   udp: true
   uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
-- name: 🇹🇭TH泰國丨yoyapai.com
+- name: 🇹🇭TH泰國丨yoyapai.com (2)
   network: ws
   port: 80
   server: www.true.th
@@ -2072,7 +2277,7 @@ proxies:
     mode: auto
     path: /api/v1/events
 - client-fingerprint: chrome
-  name: 🇨🇦CA加拿大丨yoyapai.com (2)
+  name: 🇨🇦CA加拿大丨yoyapai.com
   network: ws
   password: humanity
   port: 443
@@ -2131,7 +2336,7 @@ proxies:
   udp: true
   uuid: de78ba38-5600-47d1-b93b-b45bdf280ac0
 - client-fingerprint: chrome
-  name: 🇨🇦CA加拿大丨yoyapai.com (3)
+  name: 🇨🇦CA加拿大丨yoyapai.com (2)
   network: ws
   password: humanity
   port: 443
@@ -2215,7 +2420,7 @@ proxies:
     path: /pyip=ProxyIP.KR.CMLiussss.net
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇰HK香港丨yoyapai.com (6)
+  name: 🇭🇰HK香港丨yoyapai.com (7)
   port: 14343
   server: 27.44.143.169
   servername: thuk.huaweiyouxuan.com
@@ -2292,7 +2497,7 @@ proxies:
       Host: server15.9966338.xyz
     path: /asivewritten
 - client-fingerprint: firefox
-  name: ❓未知丨yoyapai.com (41)
+  name: ❓未知丨yoyapai.com (42)
   network: xhttp
   port: 443
   reality-opts:
@@ -2310,15 +2515,6 @@ proxies:
     host: edge-d6d4b0609348.eu-cdn391.com
     mode: stream-one
     path: /workspace/52eac742269e976f
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (42)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇩🇪DE德国
@@ -2354,10 +2550,27 @@ proxies:
   xhttp-opts:
     mode: stream-one
     path: /es
+- client-fingerprint: chrome
+  name: ❓未知丨yoyapai.com (44)
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: _LNT4Kf7pPmeEBAnmJ7xsBu3y6Kih0Ew9AFVoDa3QSg
+  server: 80.96.108.29
+  servername: md.gorobsub.com
+  skip-cert-verify: false
+  sni: md.gorobsub.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 11512726-b692-406f-ab49-7b28f44a8294
+  xhttp-opts:
+    mode: auto
+    path: /ae1b809ceb77
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 🇩🇪DE德国丨yoyapai.com (9)
+  name: 🇩🇪DE德国丨yoyapai.com (10)
   port: 443
   server: base.hosamobenl.co.uk
   servername: base.hosamobenl.co.uk
@@ -2368,7 +2581,7 @@ proxies:
   udp: true
   uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
 - client-fingerprint: firefox
-  name: 🇺🇸US美国丨yoyapai.com (2)
+  name: 🇺🇸US美国丨yoyapai.com (3)
   port: 443
   reality-opts:
     public-key: UTK3fM9wiII4uIcBYUYJwppN1HezxBPhxPfIxDHZqj4
@@ -2381,60 +2594,69 @@ proxies:
   type: vless
   udp: true
   uuid: 747db87a-0cf6-4ea7-ae6b-3293afe2cef6
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (19)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (44)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT意大利丨yoyapai.com (20)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: ❓未知丨yoyapai.com (45)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
+  port: 443
+  reality-opts:
+    public-key: A97fxYOlZFXzk9At5tXIU9PuCdvF42o0JQdovTq0wi8
+    short-id: 2958ac91fd7d96
+  server: 201.58.134.155
+  servername: mena-images.shop.samsung.com
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: mena-images.shop.samsung.com
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
+  uuid: 1ab3c7c3-e1cf-4a20-bd19-ea9041e5518b
+- client-fingerprint: chrome
+  grpc-opts: {}
   name: ❓未知丨yoyapai.com (46)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 2l0y-Mp5wtklY4jS6KOee3eq2XdWiXYqOxzrOi_CeB4
+    short-id: ea322b8b5b015812
+  server: 185.86.145.78
+  servername: emberworks.cloud
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: emberworks.cloud
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: ❓未知丨yoyapai.com (47)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
+  uuid: 88e79aa6-f431-4453-8dcc-652a0c747198
+- name: ❓未知丨yoyapai.com (47)
+  network: ws
+  port: 443
+  server: 199.232.78.120
+  servername: cdn.akamai.steamstatic.com
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: cdn.akamai.steamstatic.com
+  tls: true
+  type: vless
   udp: true
+  uuid: 8d2cbffd-43d0-458d-906b-7c54b7b51f38
+  ws-opts:
+    headers:
+      Host: ushetzijji.global.ssl.fastly.net.
+    path: /
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: workspace6c036b2914c6
+  name: ❓未知丨yoyapai.com (48)
+  network: grpc
+  port: 8443
+  reality-opts:
+    public-key: dPnrpjfG_vzjH20n0W7qNbWB5-dMxNSjeo2BpIsrXAE
+    short-id: bca958b54462eba5
+  server: 85.14.243.91
+  servername: edge-7577e858223c.eu-cdn539.com
+  skip-cert-verify: false
+  sni: edge-7577e858223c.eu-cdn539.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e75ad2eb-6c1f-45ce-8023-f5f10875df66
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇮🇱IL以色列丨yoyapai.com
@@ -2450,108 +2672,269 @@ proxies:
   type: vless
   udp: true
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- client-fingerprint: firefox
-  name: 🇳🇱NL荷兰丨yoyapai.com (5)
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  server: 196.245.52.183
-  servername: e60833x.nl7.h1clayd.click
+- name: 🇨🇦CA加拿大丨yoyapai.com (3)
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
   skip-cert-verify: false
-  sni: e60833x.nl7.h1clayd.click
+  sni: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  udp: true
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: Aparat-stream
+  name: 🇦🇪AE阿联酋丨yoyapai.com
+  network: grpc
+  port: 9990
+  server: ide.vipvirtualnet.eu
+  servername: ide.vipvirtualnet.eu
+  skip-cert-verify: false
+  sni: ide.vipvirtualnet.eu
   tls: true
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 89573ddc-bc74-49d3-a1bf-96c293d07cea
+- client-fingerprint: chrome
+  name: ❓未知丨yoyapai.com (49)
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: bPxKgZHO13GJGKjbHz0BVnsw8UIcOjz2yz8VCgGv5BI
+    short-id: 6fce2d08
+  server: 185.14.29.29
+  servername: static.gcore.pro
+  skip-cert-verify: false
+  sni: static.gcore.pro
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b1607f1-3a08-4681-8abd-83663a8155e7
+  xhttp-opts:
+    host: static.gcore.pro
+    mode: auto
+    path: /js/libs
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: ❓未知丨yoyapai.com (50)
+  port: 443
+  reality-opts:
+    public-key: aUOP5gJGQ1QFhdZuREZ8yosfPavFiJ6f_EySIBZ2WCE
+  server: 45.192.12.92
+  servername: nltimes.nl
+  skip-cert-verify: false
+  sni: nltimes.nl
+  tls: true
+  type: vless
+  udp: true
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR韩国
+  network: ws
+  port: 16616
+  server: dp8yk.xiaoyan.io
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- client-fingerprint: chrome
+  name: ❓未知丨yoyapai.com (51)
+  network: ws
+  port: 2087
+  server: 104.17.136.102
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: rezanoori4295.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: ❓未知丨yoyapai.com (52)
+  network: xhttp
+  port: 48982
+  reality-opts:
+    public-key: A1ygNS8bIvKp7ZlUnjjHX_Z2AS_e4suvSs_IkWICvGE
+  server: 178.17.53.154
+  servername: cdn6-91.yahoo.com
+  skip-cert-verify: false
+  sni: cdn6-91.yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ea1bee20-9217-42c0-acee-d12bf0c42602
   xhttp-opts:
     mode: auto
-    path: /d20896a4ce30
+    path: /
+- name: 🇭🇰HK香港丨yoyapai.com (8)
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  port: 20103
+  server: sclass-00.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  tls: true
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇭🇰HK香港丨yoyapai.com (9)
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: false
+  sni: images.ctfassets.net
+  tls: true
+  type: anytls
+  udp: true
+- name: 🇭🇰HK香港丨yoyapai.com (10)
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  servername: docs.microsoft.com
+  skip-cert-verify: false
+  sni: docs.microsoft.com
+  tls: true
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 🇹🇼TW台湾丨yoyapai.com (2)
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  servername: docs.microsoft.com
+  skip-cert-verify: false
+  sni: docs.microsoft.com
+  tls: true
+  type: anytls
+  udp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇨🇦CA加拿大丨yoyapai.com (4)
+  network: ws
+  port: 443
+  server: 104.17.147.208
+  servername: b.rack.sxsc.dpdns.org
+  skip-cert-verify: false
+  sni: b.rack.sxsc.dpdns.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
+  ws-opts:
+    headers:
+      Host: b.rack.sxsc.dpdns.org
+    path: /?ed=2048
 proxy-groups:
 - name: 🚀 节点选择
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 🇨🇦CA加拿大丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
   - ❓未知丨yoyapai.com
   - 🇬🇧GB英国丨yoyapai.com
+  - 🇬🇧GB英国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (2)
+  - 🇩🇪DE德国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
-  - 🇩🇪DE德国丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (4)
+  - 🇳🇱NL荷兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
-  - 🇩🇪DE德国丨yoyapai.com (2)
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇩🇪DE德国丨yoyapai.com (3)
-  - 🇬🇧GB英国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (8)
-  - 🇬🇧GB英国丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹IT意大利丨yoyapai.com (8)
-  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (4)
-  - ❓未知丨yoyapai.com (13)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹IT意大利丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (7)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (9)
+  - 🇮🇹IT意大利丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (10)
   - 🇮🇹IT意大利丨yoyapai.com (9)
+  - ❓未知丨yoyapai.com (11)
+  - 🇳🇿NZ新西兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (14)
-  - 🇦🇪AE阿联酋丨yoyapai.com
   - ❓未知丨yoyapai.com (15)
   - 🇮🇹IT意大利丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (18)
-  - 🇮🇹IT意大利丨yoyapai.com (11)
+  - 🇮🇹IT意大利丨yoyapai.com (12)
+  - 🇩🇪DE德国丨yoyapai.com (5)
   - ❓未知丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (20)
   - ❓未知丨yoyapai.com (21)
+  - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇮🇹IT意大利丨yoyapai.com (14)
+  - 🇮🇹IT意大利丨yoyapai.com (15)
   - ❓未知丨yoyapai.com (22)
   - ❓未知丨yoyapai.com (23)
+  - 🇮🇹IT意大利丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (24)
-  - 🇩🇪DE德国丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (12)
-  - 🇮🇹IT意大利丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (26)
   - ❓未知丨yoyapai.com (27)
-  - 🇮🇹IT意大利丨yoyapai.com (14)
-  - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (15)
-  - 🇮🇹IT意大利丨yoyapai.com (16)
   - ❓未知丨yoyapai.com (28)
+  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (29)
-  - 🇮🇹IT意大利丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (30)
-  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (31)
+  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇮🇹IT意大利丨yoyapai.com (21)
   - ❓未知丨yoyapai.com (32)
+  - ❓未知丨yoyapai.com (33)
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - 🇬🇧GB英国丨yoyapai.com (3)
   - FR法國丨yoyapai.com
   - FR法國丨yoyapai.com (2)
   - FR法國丨yoyapai.com (3)
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (33)
+  - ❓未知丨yoyapai.com (34)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com (7)
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇪🇪EE爱沙尼亚丨yoyapai.com
-  - 🇫🇮FI芬兰丨yoyapai.com
-  - ❓未知丨yoyapai.com (34)
+  - 🇩🇪DE德国丨yoyapai.com (8)
   - 🇳🇱NL荷兰丨yoyapai.com (3)
   - 🇳🇱NL荷兰丨yoyapai.com (4)
+  - 🇪🇪EE爱沙尼亚丨yoyapai.com
+  - 🇫🇮FI芬兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (35)
+  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   - 🇺🇸US美國丨yoyapai.com (2)
   - 🇺🇸 US美國丨yoyapai.com
   - 🇺🇸 US美國丨yoyapai.com (2)
@@ -2564,19 +2947,24 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (8)
   - FR法國丨yoyapai.com (4)
   - 🇺🇸US美國丨yoyapai.com (9)
-  - 🇭🇰HK香港丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (2)
   - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇯🇵JP日本節點丨yoyapai.com
+  - 🇯🇵JP日本節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
   - 🇺🇸 美國節點丨yoyapai.com
   - 🇿🇦 南非丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇲🇽MX墨西哥
+  - 🇩🇪德國丨yoyapai.com
+  - 🇹🇷土耳其丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com (2)
@@ -2584,30 +2972,37 @@ proxy-groups:
   - 🇮🇷_IR伊朗丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com
+  - 🇮🇷 伊朗丨yoyapai.com
   - 🇨🇦加拿大丨yoyapai.com
   - 🇮🇷 IR伊朗丨yoyapai.com
+  - 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  - 🇨🇿 捷克丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com
   - 🇹🇭 Thailand泰国丨yoyapai.com
   - ❓免費節點丨yoyapai.com
-  - ❓未知丨yoyapai.com (35)
+  - ❓未知丨yoyapai.com (36)
   - 🗽🇺🇸美國CloudFlare节点丨yoyapai.com
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com (2)
   - 🇹🇭TH泰国丨yoyapai.com
   - 🇩🇪DE德國丨yoyapai.com
-  - ❓未知丨yoyapai.com (36)
+  - ❓未知丨yoyapai.com (37)
   - 🇺🇸US美國丨yoyapai.com (10)
   - 🇺🇸US美國丨yoyapai.com (11)
   - 🇫🇮FI芬兰丨yoyapai.com (2)
   - 🇫🇮FI芬兰丨yoyapai.com (3)
   - 🇱🇰LK斯里兰卡丨yoyapai.com
   - 🇹🇭TH泰国
-  - ❓未知丨yoyapai.com (37)
   - ❓未知丨yoyapai.com (38)
   - ❓未知丨yoyapai.com (39)
   - ❓未知丨yoyapai.com (40)
+  - ❓未知丨yoyapai.com (41)
   - 🇪🇪EE爱沙尼亚丨yoyapai.com (2)
-  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com (2)
   - 🇨🇭瑞士丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (8)
+  - 🇩🇪DE德国丨yoyapai.com (9)
   - 🇲🇩MD摩尔多瓦丨yoyapai.com
   - 🇨🇿CZ捷克丨yoyapai.com
   - 🇰🇿KZ哈萨克斯坦丨yoyapai.com
@@ -2618,10 +3013,10 @@ proxy-groups:
   - 🇸🇬 SG新加坡
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com (3)
-  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
   - 美國丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
   - 🇺🇦烏克蘭丨yoyapai.com
   - 🇮🇷_IR_伊朗
   - 🇬🇷 希腊丨yoyapai.com
@@ -2629,123 +3024,139 @@ proxy-groups:
   - GB英國丨yoyapai.com
   - 土耳其丨yoyapai.com
   - 🇨🇴CO哥倫比亞丨yoyapai.com
-  - 🇹🇭TH泰國丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com (2)
   - JP日本丨yoyapai.com
   - 🇦🇪_阿拉伯联合酋长国丨yoyapai.com
   - 🇸🇮斯洛文尼亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com
   - 🇹🇭TH泰国丨yoyapai.com (2)
   - 🇰🇷KR韩国丨yoyapai.com
   - 🇱🇻LV拉脱维亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇨🇦CA加拿大丨yoyapai.com (2)
   - 🇹🇷TR土耳其丨yoyapai.com
   - 🇮🇳IN印度丨yoyapai.com
   - 🇳🇴NO挪威丨yoyapai.com
   - 🇹🇼TW臺灣丨yoyapai.com
   - 🇰🇷KR韩國丨yoyapai.com
-  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
   - 🇸🇬SG新加坡丨yoyapai.com
   - 🇻🇳VN越南丨yoyapai.com
   - 🇸🇬SG新加坡丨yoyapai.com (2)
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com (41)
   - ❓未知丨yoyapai.com (42)
   - 🇩🇪DE德国
   - 🇩🇪DE德国 (2)
   - ❓未知丨yoyapai.com (43)
-  - 🇩🇪DE德国丨yoyapai.com (9)
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (44)
-  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇩🇪DE德国丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (45)
   - ❓未知丨yoyapai.com (46)
   - ❓未知丨yoyapai.com (47)
+  - ❓未知丨yoyapai.com (48)
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇦🇪AE阿联酋丨yoyapai.com
+  - ❓未知丨yoyapai.com (49)
+  - ❓未知丨yoyapai.com (50)
+  - 🇰🇷KR韩国
+  - ❓未知丨yoyapai.com (51)
+  - ❓未知丨yoyapai.com (52)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (4)
   type: select
 - interval: 300
   name: ♻️ 自动选择
   proxies:
-  - 🇨🇦CA加拿大丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
   - ❓未知丨yoyapai.com
   - 🇬🇧GB英国丨yoyapai.com
+  - 🇬🇧GB英国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (2)
+  - 🇩🇪DE德国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
-  - 🇩🇪DE德国丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (4)
+  - 🇳🇱NL荷兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
-  - 🇩🇪DE德国丨yoyapai.com (2)
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇩🇪DE德国丨yoyapai.com (3)
-  - 🇬🇧GB英国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (8)
-  - 🇬🇧GB英国丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹IT意大利丨yoyapai.com (8)
-  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (4)
-  - ❓未知丨yoyapai.com (13)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹IT意大利丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (7)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (9)
+  - 🇮🇹IT意大利丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (10)
   - 🇮🇹IT意大利丨yoyapai.com (9)
+  - ❓未知丨yoyapai.com (11)
+  - 🇳🇿NZ新西兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (14)
-  - 🇦🇪AE阿联酋丨yoyapai.com
   - ❓未知丨yoyapai.com (15)
   - 🇮🇹IT意大利丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (18)
-  - 🇮🇹IT意大利丨yoyapai.com (11)
+  - 🇮🇹IT意大利丨yoyapai.com (12)
+  - 🇩🇪DE德国丨yoyapai.com (5)
   - ❓未知丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (20)
   - ❓未知丨yoyapai.com (21)
+  - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇮🇹IT意大利丨yoyapai.com (14)
+  - 🇮🇹IT意大利丨yoyapai.com (15)
   - ❓未知丨yoyapai.com (22)
   - ❓未知丨yoyapai.com (23)
+  - 🇮🇹IT意大利丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (24)
-  - 🇩🇪DE德国丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (12)
-  - 🇮🇹IT意大利丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (26)
   - ❓未知丨yoyapai.com (27)
-  - 🇮🇹IT意大利丨yoyapai.com (14)
-  - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (15)
-  - 🇮🇹IT意大利丨yoyapai.com (16)
   - ❓未知丨yoyapai.com (28)
+  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (29)
-  - 🇮🇹IT意大利丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (30)
-  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (31)
+  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇮🇹IT意大利丨yoyapai.com (21)
   - ❓未知丨yoyapai.com (32)
+  - ❓未知丨yoyapai.com (33)
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - 🇬🇧GB英国丨yoyapai.com (3)
   - FR法國丨yoyapai.com
   - FR法國丨yoyapai.com (2)
   - FR法國丨yoyapai.com (3)
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (33)
+  - ❓未知丨yoyapai.com (34)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com (7)
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇪🇪EE爱沙尼亚丨yoyapai.com
-  - 🇫🇮FI芬兰丨yoyapai.com
-  - ❓未知丨yoyapai.com (34)
+  - 🇩🇪DE德国丨yoyapai.com (8)
   - 🇳🇱NL荷兰丨yoyapai.com (3)
   - 🇳🇱NL荷兰丨yoyapai.com (4)
+  - 🇪🇪EE爱沙尼亚丨yoyapai.com
+  - 🇫🇮FI芬兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (35)
+  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   - 🇺🇸US美國丨yoyapai.com (2)
   - 🇺🇸 US美國丨yoyapai.com
   - 🇺🇸 US美國丨yoyapai.com (2)
@@ -2758,19 +3169,24 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (8)
   - FR法國丨yoyapai.com (4)
   - 🇺🇸US美國丨yoyapai.com (9)
-  - 🇭🇰HK香港丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (2)
   - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇯🇵JP日本節點丨yoyapai.com
+  - 🇯🇵JP日本節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
   - 🇺🇸 美國節點丨yoyapai.com
   - 🇿🇦 南非丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇲🇽MX墨西哥
+  - 🇩🇪德國丨yoyapai.com
+  - 🇹🇷土耳其丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com (2)
@@ -2778,30 +3194,37 @@ proxy-groups:
   - 🇮🇷_IR伊朗丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com
+  - 🇮🇷 伊朗丨yoyapai.com
   - 🇨🇦加拿大丨yoyapai.com
   - 🇮🇷 IR伊朗丨yoyapai.com
+  - 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  - 🇨🇿 捷克丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com
   - 🇹🇭 Thailand泰国丨yoyapai.com
   - ❓免費節點丨yoyapai.com
-  - ❓未知丨yoyapai.com (35)
+  - ❓未知丨yoyapai.com (36)
   - 🗽🇺🇸美國CloudFlare节点丨yoyapai.com
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com (2)
   - 🇹🇭TH泰国丨yoyapai.com
   - 🇩🇪DE德國丨yoyapai.com
-  - ❓未知丨yoyapai.com (36)
+  - ❓未知丨yoyapai.com (37)
   - 🇺🇸US美國丨yoyapai.com (10)
   - 🇺🇸US美國丨yoyapai.com (11)
   - 🇫🇮FI芬兰丨yoyapai.com (2)
   - 🇫🇮FI芬兰丨yoyapai.com (3)
   - 🇱🇰LK斯里兰卡丨yoyapai.com
   - 🇹🇭TH泰国
-  - ❓未知丨yoyapai.com (37)
   - ❓未知丨yoyapai.com (38)
   - ❓未知丨yoyapai.com (39)
   - ❓未知丨yoyapai.com (40)
+  - ❓未知丨yoyapai.com (41)
   - 🇪🇪EE爱沙尼亚丨yoyapai.com (2)
-  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com (2)
   - 🇨🇭瑞士丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (8)
+  - 🇩🇪DE德国丨yoyapai.com (9)
   - 🇲🇩MD摩尔多瓦丨yoyapai.com
   - 🇨🇿CZ捷克丨yoyapai.com
   - 🇰🇿KZ哈萨克斯坦丨yoyapai.com
@@ -2812,10 +3235,10 @@ proxy-groups:
   - 🇸🇬 SG新加坡
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com (3)
-  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
   - 美國丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
   - 🇺🇦烏克蘭丨yoyapai.com
   - 🇮🇷_IR_伊朗
   - 🇬🇷 希腊丨yoyapai.com
@@ -2823,40 +3246,49 @@ proxy-groups:
   - GB英國丨yoyapai.com
   - 土耳其丨yoyapai.com
   - 🇨🇴CO哥倫比亞丨yoyapai.com
-  - 🇹🇭TH泰國丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com (2)
   - JP日本丨yoyapai.com
   - 🇦🇪_阿拉伯联合酋长国丨yoyapai.com
   - 🇸🇮斯洛文尼亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com
   - 🇹🇭TH泰国丨yoyapai.com (2)
   - 🇰🇷KR韩国丨yoyapai.com
   - 🇱🇻LV拉脱维亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇨🇦CA加拿大丨yoyapai.com (2)
   - 🇹🇷TR土耳其丨yoyapai.com
   - 🇮🇳IN印度丨yoyapai.com
   - 🇳🇴NO挪威丨yoyapai.com
   - 🇹🇼TW臺灣丨yoyapai.com
   - 🇰🇷KR韩國丨yoyapai.com
-  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
   - 🇸🇬SG新加坡丨yoyapai.com
   - 🇻🇳VN越南丨yoyapai.com
   - 🇸🇬SG新加坡丨yoyapai.com (2)
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com (41)
   - ❓未知丨yoyapai.com (42)
   - 🇩🇪DE德国
   - 🇩🇪DE德国 (2)
   - ❓未知丨yoyapai.com (43)
-  - 🇩🇪DE德国丨yoyapai.com (9)
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (44)
-  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇩🇪DE德国丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (45)
   - ❓未知丨yoyapai.com (46)
   - ❓未知丨yoyapai.com (47)
+  - ❓未知丨yoyapai.com (48)
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇦🇪AE阿联酋丨yoyapai.com
+  - ❓未知丨yoyapai.com (49)
+  - ❓未知丨yoyapai.com (50)
+  - 🇰🇷KR韩国
+  - ❓未知丨yoyapai.com (51)
+  - ❓未知丨yoyapai.com (52)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (4)
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2865,85 +3297,92 @@ proxy-groups:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 🇨🇦CA加拿大丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
   - ❓未知丨yoyapai.com
   - 🇬🇧GB英国丨yoyapai.com
+  - 🇬🇧GB英国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (2)
+  - 🇩🇪DE德国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
-  - 🇩🇪DE德国丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (4)
+  - 🇳🇱NL荷兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
-  - 🇩🇪DE德国丨yoyapai.com (2)
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇩🇪DE德国丨yoyapai.com (3)
-  - 🇬🇧GB英国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (8)
-  - 🇬🇧GB英国丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹IT意大利丨yoyapai.com (8)
-  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (4)
-  - ❓未知丨yoyapai.com (13)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹IT意大利丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (7)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (9)
+  - 🇮🇹IT意大利丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (10)
   - 🇮🇹IT意大利丨yoyapai.com (9)
+  - ❓未知丨yoyapai.com (11)
+  - 🇳🇿NZ新西兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (14)
-  - 🇦🇪AE阿联酋丨yoyapai.com
   - ❓未知丨yoyapai.com (15)
   - 🇮🇹IT意大利丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (18)
-  - 🇮🇹IT意大利丨yoyapai.com (11)
+  - 🇮🇹IT意大利丨yoyapai.com (12)
+  - 🇩🇪DE德国丨yoyapai.com (5)
   - ❓未知丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (20)
   - ❓未知丨yoyapai.com (21)
+  - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇮🇹IT意大利丨yoyapai.com (14)
+  - 🇮🇹IT意大利丨yoyapai.com (15)
   - ❓未知丨yoyapai.com (22)
   - ❓未知丨yoyapai.com (23)
+  - 🇮🇹IT意大利丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (24)
-  - 🇩🇪DE德国丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (12)
-  - 🇮🇹IT意大利丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (26)
   - ❓未知丨yoyapai.com (27)
-  - 🇮🇹IT意大利丨yoyapai.com (14)
-  - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (15)
-  - 🇮🇹IT意大利丨yoyapai.com (16)
   - ❓未知丨yoyapai.com (28)
+  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (29)
-  - 🇮🇹IT意大利丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (30)
-  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (31)
+  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇮🇹IT意大利丨yoyapai.com (21)
   - ❓未知丨yoyapai.com (32)
+  - ❓未知丨yoyapai.com (33)
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - 🇬🇧GB英国丨yoyapai.com (3)
   - FR法國丨yoyapai.com
   - FR法國丨yoyapai.com (2)
   - FR法國丨yoyapai.com (3)
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (33)
+  - ❓未知丨yoyapai.com (34)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com (7)
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇪🇪EE爱沙尼亚丨yoyapai.com
-  - 🇫🇮FI芬兰丨yoyapai.com
-  - ❓未知丨yoyapai.com (34)
+  - 🇩🇪DE德国丨yoyapai.com (8)
   - 🇳🇱NL荷兰丨yoyapai.com (3)
   - 🇳🇱NL荷兰丨yoyapai.com (4)
+  - 🇪🇪EE爱沙尼亚丨yoyapai.com
+  - 🇫🇮FI芬兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (35)
+  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   - 🇺🇸US美國丨yoyapai.com (2)
   - 🇺🇸 US美國丨yoyapai.com
   - 🇺🇸 US美國丨yoyapai.com (2)
@@ -2956,19 +3395,24 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (8)
   - FR法國丨yoyapai.com (4)
   - 🇺🇸US美國丨yoyapai.com (9)
-  - 🇭🇰HK香港丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (2)
   - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇯🇵JP日本節點丨yoyapai.com
+  - 🇯🇵JP日本節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
   - 🇺🇸 美國節點丨yoyapai.com
   - 🇿🇦 南非丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇲🇽MX墨西哥
+  - 🇩🇪德國丨yoyapai.com
+  - 🇹🇷土耳其丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com (2)
@@ -2976,30 +3420,37 @@ proxy-groups:
   - 🇮🇷_IR伊朗丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com
+  - 🇮🇷 伊朗丨yoyapai.com
   - 🇨🇦加拿大丨yoyapai.com
   - 🇮🇷 IR伊朗丨yoyapai.com
+  - 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  - 🇨🇿 捷克丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com
   - 🇹🇭 Thailand泰国丨yoyapai.com
   - ❓免費節點丨yoyapai.com
-  - ❓未知丨yoyapai.com (35)
+  - ❓未知丨yoyapai.com (36)
   - 🗽🇺🇸美國CloudFlare节点丨yoyapai.com
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com (2)
   - 🇹🇭TH泰国丨yoyapai.com
   - 🇩🇪DE德國丨yoyapai.com
-  - ❓未知丨yoyapai.com (36)
+  - ❓未知丨yoyapai.com (37)
   - 🇺🇸US美國丨yoyapai.com (10)
   - 🇺🇸US美國丨yoyapai.com (11)
   - 🇫🇮FI芬兰丨yoyapai.com (2)
   - 🇫🇮FI芬兰丨yoyapai.com (3)
   - 🇱🇰LK斯里兰卡丨yoyapai.com
   - 🇹🇭TH泰国
-  - ❓未知丨yoyapai.com (37)
   - ❓未知丨yoyapai.com (38)
   - ❓未知丨yoyapai.com (39)
   - ❓未知丨yoyapai.com (40)
+  - ❓未知丨yoyapai.com (41)
   - 🇪🇪EE爱沙尼亚丨yoyapai.com (2)
-  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com (2)
   - 🇨🇭瑞士丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (8)
+  - 🇩🇪DE德国丨yoyapai.com (9)
   - 🇲🇩MD摩尔多瓦丨yoyapai.com
   - 🇨🇿CZ捷克丨yoyapai.com
   - 🇰🇿KZ哈萨克斯坦丨yoyapai.com
@@ -3010,10 +3461,10 @@ proxy-groups:
   - 🇸🇬 SG新加坡
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com (3)
-  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
   - 美國丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
   - 🇺🇦烏克蘭丨yoyapai.com
   - 🇮🇷_IR_伊朗
   - 🇬🇷 希腊丨yoyapai.com
@@ -3021,124 +3472,140 @@ proxy-groups:
   - GB英國丨yoyapai.com
   - 土耳其丨yoyapai.com
   - 🇨🇴CO哥倫比亞丨yoyapai.com
-  - 🇹🇭TH泰國丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com (2)
   - JP日本丨yoyapai.com
   - 🇦🇪_阿拉伯联合酋长国丨yoyapai.com
   - 🇸🇮斯洛文尼亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com
   - 🇹🇭TH泰国丨yoyapai.com (2)
   - 🇰🇷KR韩国丨yoyapai.com
   - 🇱🇻LV拉脱维亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇨🇦CA加拿大丨yoyapai.com (2)
   - 🇹🇷TR土耳其丨yoyapai.com
   - 🇮🇳IN印度丨yoyapai.com
   - 🇳🇴NO挪威丨yoyapai.com
   - 🇹🇼TW臺灣丨yoyapai.com
   - 🇰🇷KR韩國丨yoyapai.com
-  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
   - 🇸🇬SG新加坡丨yoyapai.com
   - 🇻🇳VN越南丨yoyapai.com
   - 🇸🇬SG新加坡丨yoyapai.com (2)
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com (41)
   - ❓未知丨yoyapai.com (42)
   - 🇩🇪DE德国
   - 🇩🇪DE德国 (2)
   - ❓未知丨yoyapai.com (43)
-  - 🇩🇪DE德国丨yoyapai.com (9)
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (44)
-  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇩🇪DE德国丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (45)
   - ❓未知丨yoyapai.com (46)
   - ❓未知丨yoyapai.com (47)
+  - ❓未知丨yoyapai.com (48)
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇦🇪AE阿联酋丨yoyapai.com
+  - ❓未知丨yoyapai.com (49)
+  - ❓未知丨yoyapai.com (50)
+  - 🇰🇷KR韩国
+  - ❓未知丨yoyapai.com (51)
+  - ❓未知丨yoyapai.com (52)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (4)
   type: select
 - name: 📲 电报信息
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 🇨🇦CA加拿大丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
   - ❓未知丨yoyapai.com
   - 🇬🇧GB英国丨yoyapai.com
+  - 🇬🇧GB英国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (2)
+  - 🇩🇪DE德国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
-  - 🇩🇪DE德国丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (4)
+  - 🇳🇱NL荷兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
-  - 🇩🇪DE德国丨yoyapai.com (2)
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇩🇪DE德国丨yoyapai.com (3)
-  - 🇬🇧GB英国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (8)
-  - 🇬🇧GB英国丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹IT意大利丨yoyapai.com (8)
-  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (4)
-  - ❓未知丨yoyapai.com (13)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹IT意大利丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (7)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (9)
+  - 🇮🇹IT意大利丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (10)
   - 🇮🇹IT意大利丨yoyapai.com (9)
+  - ❓未知丨yoyapai.com (11)
+  - 🇳🇿NZ新西兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (14)
-  - 🇦🇪AE阿联酋丨yoyapai.com
   - ❓未知丨yoyapai.com (15)
   - 🇮🇹IT意大利丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (18)
-  - 🇮🇹IT意大利丨yoyapai.com (11)
+  - 🇮🇹IT意大利丨yoyapai.com (12)
+  - 🇩🇪DE德国丨yoyapai.com (5)
   - ❓未知丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (20)
   - ❓未知丨yoyapai.com (21)
+  - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇮🇹IT意大利丨yoyapai.com (14)
+  - 🇮🇹IT意大利丨yoyapai.com (15)
   - ❓未知丨yoyapai.com (22)
   - ❓未知丨yoyapai.com (23)
+  - 🇮🇹IT意大利丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (24)
-  - 🇩🇪DE德国丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (12)
-  - 🇮🇹IT意大利丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (26)
   - ❓未知丨yoyapai.com (27)
-  - 🇮🇹IT意大利丨yoyapai.com (14)
-  - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (15)
-  - 🇮🇹IT意大利丨yoyapai.com (16)
   - ❓未知丨yoyapai.com (28)
+  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (29)
-  - 🇮🇹IT意大利丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (30)
-  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (31)
+  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇮🇹IT意大利丨yoyapai.com (21)
   - ❓未知丨yoyapai.com (32)
+  - ❓未知丨yoyapai.com (33)
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - 🇬🇧GB英国丨yoyapai.com (3)
   - FR法國丨yoyapai.com
   - FR法國丨yoyapai.com (2)
   - FR法國丨yoyapai.com (3)
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (33)
+  - ❓未知丨yoyapai.com (34)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com (7)
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇪🇪EE爱沙尼亚丨yoyapai.com
-  - 🇫🇮FI芬兰丨yoyapai.com
-  - ❓未知丨yoyapai.com (34)
+  - 🇩🇪DE德国丨yoyapai.com (8)
   - 🇳🇱NL荷兰丨yoyapai.com (3)
   - 🇳🇱NL荷兰丨yoyapai.com (4)
+  - 🇪🇪EE爱沙尼亚丨yoyapai.com
+  - 🇫🇮FI芬兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (35)
+  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   - 🇺🇸US美國丨yoyapai.com (2)
   - 🇺🇸 US美國丨yoyapai.com
   - 🇺🇸 US美國丨yoyapai.com (2)
@@ -3151,19 +3618,24 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (8)
   - FR法國丨yoyapai.com (4)
   - 🇺🇸US美國丨yoyapai.com (9)
-  - 🇭🇰HK香港丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (2)
   - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇯🇵JP日本節點丨yoyapai.com
+  - 🇯🇵JP日本節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
   - 🇺🇸 美國節點丨yoyapai.com
   - 🇿🇦 南非丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇲🇽MX墨西哥
+  - 🇩🇪德國丨yoyapai.com
+  - 🇹🇷土耳其丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com (2)
@@ -3171,30 +3643,37 @@ proxy-groups:
   - 🇮🇷_IR伊朗丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com
+  - 🇮🇷 伊朗丨yoyapai.com
   - 🇨🇦加拿大丨yoyapai.com
   - 🇮🇷 IR伊朗丨yoyapai.com
+  - 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  - 🇨🇿 捷克丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com
   - 🇹🇭 Thailand泰国丨yoyapai.com
   - ❓免費節點丨yoyapai.com
-  - ❓未知丨yoyapai.com (35)
+  - ❓未知丨yoyapai.com (36)
   - 🗽🇺🇸美國CloudFlare节点丨yoyapai.com
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com (2)
   - 🇹🇭TH泰国丨yoyapai.com
   - 🇩🇪DE德國丨yoyapai.com
-  - ❓未知丨yoyapai.com (36)
+  - ❓未知丨yoyapai.com (37)
   - 🇺🇸US美國丨yoyapai.com (10)
   - 🇺🇸US美國丨yoyapai.com (11)
   - 🇫🇮FI芬兰丨yoyapai.com (2)
   - 🇫🇮FI芬兰丨yoyapai.com (3)
   - 🇱🇰LK斯里兰卡丨yoyapai.com
   - 🇹🇭TH泰国
-  - ❓未知丨yoyapai.com (37)
   - ❓未知丨yoyapai.com (38)
   - ❓未知丨yoyapai.com (39)
   - ❓未知丨yoyapai.com (40)
+  - ❓未知丨yoyapai.com (41)
   - 🇪🇪EE爱沙尼亚丨yoyapai.com (2)
-  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com (2)
   - 🇨🇭瑞士丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (8)
+  - 🇩🇪DE德国丨yoyapai.com (9)
   - 🇲🇩MD摩尔多瓦丨yoyapai.com
   - 🇨🇿CZ捷克丨yoyapai.com
   - 🇰🇿KZ哈萨克斯坦丨yoyapai.com
@@ -3205,10 +3684,10 @@ proxy-groups:
   - 🇸🇬 SG新加坡
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com (3)
-  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
   - 美國丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
   - 🇺🇦烏克蘭丨yoyapai.com
   - 🇮🇷_IR_伊朗
   - 🇬🇷 希腊丨yoyapai.com
@@ -3216,124 +3695,140 @@ proxy-groups:
   - GB英國丨yoyapai.com
   - 土耳其丨yoyapai.com
   - 🇨🇴CO哥倫比亞丨yoyapai.com
-  - 🇹🇭TH泰國丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com (2)
   - JP日本丨yoyapai.com
   - 🇦🇪_阿拉伯联合酋长国丨yoyapai.com
   - 🇸🇮斯洛文尼亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com
   - 🇹🇭TH泰国丨yoyapai.com (2)
   - 🇰🇷KR韩国丨yoyapai.com
   - 🇱🇻LV拉脱维亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇨🇦CA加拿大丨yoyapai.com (2)
   - 🇹🇷TR土耳其丨yoyapai.com
   - 🇮🇳IN印度丨yoyapai.com
   - 🇳🇴NO挪威丨yoyapai.com
   - 🇹🇼TW臺灣丨yoyapai.com
   - 🇰🇷KR韩國丨yoyapai.com
-  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
   - 🇸🇬SG新加坡丨yoyapai.com
   - 🇻🇳VN越南丨yoyapai.com
   - 🇸🇬SG新加坡丨yoyapai.com (2)
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com (41)
   - ❓未知丨yoyapai.com (42)
   - 🇩🇪DE德国
   - 🇩🇪DE德国 (2)
   - ❓未知丨yoyapai.com (43)
-  - 🇩🇪DE德国丨yoyapai.com (9)
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (44)
-  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇩🇪DE德国丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (45)
   - ❓未知丨yoyapai.com (46)
   - ❓未知丨yoyapai.com (47)
+  - ❓未知丨yoyapai.com (48)
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇦🇪AE阿联酋丨yoyapai.com
+  - ❓未知丨yoyapai.com (49)
+  - ❓未知丨yoyapai.com (50)
+  - 🇰🇷KR韩国
+  - ❓未知丨yoyapai.com (51)
+  - ❓未知丨yoyapai.com (52)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (4)
   type: select
 - name: Ⓜ️ 微软服务
   proxies:
   - 🎯 全球直连
   - 🚀 节点选择
-  - 🇨🇦CA加拿大丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
   - ❓未知丨yoyapai.com
   - 🇬🇧GB英国丨yoyapai.com
+  - 🇬🇧GB英国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (2)
+  - 🇩🇪DE德国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
-  - 🇩🇪DE德国丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (4)
+  - 🇳🇱NL荷兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
-  - 🇩🇪DE德国丨yoyapai.com (2)
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇩🇪DE德国丨yoyapai.com (3)
-  - 🇬🇧GB英国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (8)
-  - 🇬🇧GB英国丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹IT意大利丨yoyapai.com (8)
-  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (4)
-  - ❓未知丨yoyapai.com (13)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹IT意大利丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (7)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (9)
+  - 🇮🇹IT意大利丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (10)
   - 🇮🇹IT意大利丨yoyapai.com (9)
+  - ❓未知丨yoyapai.com (11)
+  - 🇳🇿NZ新西兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (14)
-  - 🇦🇪AE阿联酋丨yoyapai.com
   - ❓未知丨yoyapai.com (15)
   - 🇮🇹IT意大利丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (18)
-  - 🇮🇹IT意大利丨yoyapai.com (11)
+  - 🇮🇹IT意大利丨yoyapai.com (12)
+  - 🇩🇪DE德国丨yoyapai.com (5)
   - ❓未知丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (20)
   - ❓未知丨yoyapai.com (21)
+  - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇮🇹IT意大利丨yoyapai.com (14)
+  - 🇮🇹IT意大利丨yoyapai.com (15)
   - ❓未知丨yoyapai.com (22)
   - ❓未知丨yoyapai.com (23)
+  - 🇮🇹IT意大利丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (24)
-  - 🇩🇪DE德国丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (12)
-  - 🇮🇹IT意大利丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (26)
   - ❓未知丨yoyapai.com (27)
-  - 🇮🇹IT意大利丨yoyapai.com (14)
-  - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (15)
-  - 🇮🇹IT意大利丨yoyapai.com (16)
   - ❓未知丨yoyapai.com (28)
+  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (29)
-  - 🇮🇹IT意大利丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (30)
-  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (31)
+  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇮🇹IT意大利丨yoyapai.com (21)
   - ❓未知丨yoyapai.com (32)
+  - ❓未知丨yoyapai.com (33)
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - 🇬🇧GB英国丨yoyapai.com (3)
   - FR法國丨yoyapai.com
   - FR法國丨yoyapai.com (2)
   - FR法國丨yoyapai.com (3)
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (33)
+  - ❓未知丨yoyapai.com (34)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com (7)
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇪🇪EE爱沙尼亚丨yoyapai.com
-  - 🇫🇮FI芬兰丨yoyapai.com
-  - ❓未知丨yoyapai.com (34)
+  - 🇩🇪DE德国丨yoyapai.com (8)
   - 🇳🇱NL荷兰丨yoyapai.com (3)
   - 🇳🇱NL荷兰丨yoyapai.com (4)
+  - 🇪🇪EE爱沙尼亚丨yoyapai.com
+  - 🇫🇮FI芬兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (35)
+  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   - 🇺🇸US美國丨yoyapai.com (2)
   - 🇺🇸 US美國丨yoyapai.com
   - 🇺🇸 US美國丨yoyapai.com (2)
@@ -3346,19 +3841,24 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (8)
   - FR法國丨yoyapai.com (4)
   - 🇺🇸US美國丨yoyapai.com (9)
-  - 🇭🇰HK香港丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (2)
   - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇯🇵JP日本節點丨yoyapai.com
+  - 🇯🇵JP日本節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
   - 🇺🇸 美國節點丨yoyapai.com
   - 🇿🇦 南非丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇲🇽MX墨西哥
+  - 🇩🇪德國丨yoyapai.com
+  - 🇹🇷土耳其丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com (2)
@@ -3366,30 +3866,37 @@ proxy-groups:
   - 🇮🇷_IR伊朗丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com
+  - 🇮🇷 伊朗丨yoyapai.com
   - 🇨🇦加拿大丨yoyapai.com
   - 🇮🇷 IR伊朗丨yoyapai.com
+  - 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  - 🇨🇿 捷克丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com
   - 🇹🇭 Thailand泰国丨yoyapai.com
   - ❓免費節點丨yoyapai.com
-  - ❓未知丨yoyapai.com (35)
+  - ❓未知丨yoyapai.com (36)
   - 🗽🇺🇸美國CloudFlare节点丨yoyapai.com
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com (2)
   - 🇹🇭TH泰国丨yoyapai.com
   - 🇩🇪DE德國丨yoyapai.com
-  - ❓未知丨yoyapai.com (36)
+  - ❓未知丨yoyapai.com (37)
   - 🇺🇸US美國丨yoyapai.com (10)
   - 🇺🇸US美國丨yoyapai.com (11)
   - 🇫🇮FI芬兰丨yoyapai.com (2)
   - 🇫🇮FI芬兰丨yoyapai.com (3)
   - 🇱🇰LK斯里兰卡丨yoyapai.com
   - 🇹🇭TH泰国
-  - ❓未知丨yoyapai.com (37)
   - ❓未知丨yoyapai.com (38)
   - ❓未知丨yoyapai.com (39)
   - ❓未知丨yoyapai.com (40)
+  - ❓未知丨yoyapai.com (41)
   - 🇪🇪EE爱沙尼亚丨yoyapai.com (2)
-  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com (2)
   - 🇨🇭瑞士丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (8)
+  - 🇩🇪DE德国丨yoyapai.com (9)
   - 🇲🇩MD摩尔多瓦丨yoyapai.com
   - 🇨🇿CZ捷克丨yoyapai.com
   - 🇰🇿KZ哈萨克斯坦丨yoyapai.com
@@ -3400,10 +3907,10 @@ proxy-groups:
   - 🇸🇬 SG新加坡
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com (3)
-  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
   - 美國丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
   - 🇺🇦烏克蘭丨yoyapai.com
   - 🇮🇷_IR_伊朗
   - 🇬🇷 希腊丨yoyapai.com
@@ -3411,124 +3918,140 @@ proxy-groups:
   - GB英國丨yoyapai.com
   - 土耳其丨yoyapai.com
   - 🇨🇴CO哥倫比亞丨yoyapai.com
-  - 🇹🇭TH泰國丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com (2)
   - JP日本丨yoyapai.com
   - 🇦🇪_阿拉伯联合酋长国丨yoyapai.com
   - 🇸🇮斯洛文尼亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com
   - 🇹🇭TH泰国丨yoyapai.com (2)
   - 🇰🇷KR韩国丨yoyapai.com
   - 🇱🇻LV拉脱维亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇨🇦CA加拿大丨yoyapai.com (2)
   - 🇹🇷TR土耳其丨yoyapai.com
   - 🇮🇳IN印度丨yoyapai.com
   - 🇳🇴NO挪威丨yoyapai.com
   - 🇹🇼TW臺灣丨yoyapai.com
   - 🇰🇷KR韩國丨yoyapai.com
-  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
   - 🇸🇬SG新加坡丨yoyapai.com
   - 🇻🇳VN越南丨yoyapai.com
   - 🇸🇬SG新加坡丨yoyapai.com (2)
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com (41)
   - ❓未知丨yoyapai.com (42)
   - 🇩🇪DE德国
   - 🇩🇪DE德国 (2)
   - ❓未知丨yoyapai.com (43)
-  - 🇩🇪DE德国丨yoyapai.com (9)
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (44)
-  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇩🇪DE德国丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (45)
   - ❓未知丨yoyapai.com (46)
   - ❓未知丨yoyapai.com (47)
+  - ❓未知丨yoyapai.com (48)
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇦🇪AE阿联酋丨yoyapai.com
+  - ❓未知丨yoyapai.com (49)
+  - ❓未知丨yoyapai.com (50)
+  - 🇰🇷KR韩国
+  - ❓未知丨yoyapai.com (51)
+  - ❓未知丨yoyapai.com (52)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (4)
   type: select
 - name: 🍎 苹果服务
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 🇨🇦CA加拿大丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
   - ❓未知丨yoyapai.com
   - 🇬🇧GB英国丨yoyapai.com
+  - 🇬🇧GB英国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (2)
+  - 🇩🇪DE德国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
-  - 🇩🇪DE德国丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (4)
+  - 🇳🇱NL荷兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
-  - 🇩🇪DE德国丨yoyapai.com (2)
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇩🇪DE德国丨yoyapai.com (3)
-  - 🇬🇧GB英国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (8)
-  - 🇬🇧GB英国丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹IT意大利丨yoyapai.com (8)
-  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (4)
-  - ❓未知丨yoyapai.com (13)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹IT意大利丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (7)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (9)
+  - 🇮🇹IT意大利丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (10)
   - 🇮🇹IT意大利丨yoyapai.com (9)
+  - ❓未知丨yoyapai.com (11)
+  - 🇳🇿NZ新西兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (14)
-  - 🇦🇪AE阿联酋丨yoyapai.com
   - ❓未知丨yoyapai.com (15)
   - 🇮🇹IT意大利丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (18)
-  - 🇮🇹IT意大利丨yoyapai.com (11)
+  - 🇮🇹IT意大利丨yoyapai.com (12)
+  - 🇩🇪DE德国丨yoyapai.com (5)
   - ❓未知丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (20)
   - ❓未知丨yoyapai.com (21)
+  - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇮🇹IT意大利丨yoyapai.com (14)
+  - 🇮🇹IT意大利丨yoyapai.com (15)
   - ❓未知丨yoyapai.com (22)
   - ❓未知丨yoyapai.com (23)
+  - 🇮🇹IT意大利丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (24)
-  - 🇩🇪DE德国丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (12)
-  - 🇮🇹IT意大利丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (26)
   - ❓未知丨yoyapai.com (27)
-  - 🇮🇹IT意大利丨yoyapai.com (14)
-  - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (15)
-  - 🇮🇹IT意大利丨yoyapai.com (16)
   - ❓未知丨yoyapai.com (28)
+  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (29)
-  - 🇮🇹IT意大利丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (30)
-  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (31)
+  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇮🇹IT意大利丨yoyapai.com (21)
   - ❓未知丨yoyapai.com (32)
+  - ❓未知丨yoyapai.com (33)
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - 🇬🇧GB英国丨yoyapai.com (3)
   - FR法國丨yoyapai.com
   - FR法國丨yoyapai.com (2)
   - FR法國丨yoyapai.com (3)
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (33)
+  - ❓未知丨yoyapai.com (34)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com (7)
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇪🇪EE爱沙尼亚丨yoyapai.com
-  - 🇫🇮FI芬兰丨yoyapai.com
-  - ❓未知丨yoyapai.com (34)
+  - 🇩🇪DE德国丨yoyapai.com (8)
   - 🇳🇱NL荷兰丨yoyapai.com (3)
   - 🇳🇱NL荷兰丨yoyapai.com (4)
+  - 🇪🇪EE爱沙尼亚丨yoyapai.com
+  - 🇫🇮FI芬兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (35)
+  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   - 🇺🇸US美國丨yoyapai.com (2)
   - 🇺🇸 US美國丨yoyapai.com
   - 🇺🇸 US美國丨yoyapai.com (2)
@@ -3541,19 +4064,24 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (8)
   - FR法國丨yoyapai.com (4)
   - 🇺🇸US美國丨yoyapai.com (9)
-  - 🇭🇰HK香港丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (2)
   - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇯🇵JP日本節點丨yoyapai.com
+  - 🇯🇵JP日本節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
   - 🇺🇸 美國節點丨yoyapai.com
   - 🇿🇦 南非丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇲🇽MX墨西哥
+  - 🇩🇪德國丨yoyapai.com
+  - 🇹🇷土耳其丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com (2)
@@ -3561,30 +4089,37 @@ proxy-groups:
   - 🇮🇷_IR伊朗丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com
+  - 🇮🇷 伊朗丨yoyapai.com
   - 🇨🇦加拿大丨yoyapai.com
   - 🇮🇷 IR伊朗丨yoyapai.com
+  - 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  - 🇨🇿 捷克丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com
   - 🇹🇭 Thailand泰国丨yoyapai.com
   - ❓免費節點丨yoyapai.com
-  - ❓未知丨yoyapai.com (35)
+  - ❓未知丨yoyapai.com (36)
   - 🗽🇺🇸美國CloudFlare节点丨yoyapai.com
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com (2)
   - 🇹🇭TH泰国丨yoyapai.com
   - 🇩🇪DE德國丨yoyapai.com
-  - ❓未知丨yoyapai.com (36)
+  - ❓未知丨yoyapai.com (37)
   - 🇺🇸US美國丨yoyapai.com (10)
   - 🇺🇸US美國丨yoyapai.com (11)
   - 🇫🇮FI芬兰丨yoyapai.com (2)
   - 🇫🇮FI芬兰丨yoyapai.com (3)
   - 🇱🇰LK斯里兰卡丨yoyapai.com
   - 🇹🇭TH泰国
-  - ❓未知丨yoyapai.com (37)
   - ❓未知丨yoyapai.com (38)
   - ❓未知丨yoyapai.com (39)
   - ❓未知丨yoyapai.com (40)
+  - ❓未知丨yoyapai.com (41)
   - 🇪🇪EE爱沙尼亚丨yoyapai.com (2)
-  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com (2)
   - 🇨🇭瑞士丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (8)
+  - 🇩🇪DE德国丨yoyapai.com (9)
   - 🇲🇩MD摩尔多瓦丨yoyapai.com
   - 🇨🇿CZ捷克丨yoyapai.com
   - 🇰🇿KZ哈萨克斯坦丨yoyapai.com
@@ -3595,10 +4130,10 @@ proxy-groups:
   - 🇸🇬 SG新加坡
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com (3)
-  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
   - 美國丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
   - 🇺🇦烏克蘭丨yoyapai.com
   - 🇮🇷_IR_伊朗
   - 🇬🇷 希腊丨yoyapai.com
@@ -3606,40 +4141,49 @@ proxy-groups:
   - GB英國丨yoyapai.com
   - 土耳其丨yoyapai.com
   - 🇨🇴CO哥倫比亞丨yoyapai.com
-  - 🇹🇭TH泰國丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com (2)
   - JP日本丨yoyapai.com
   - 🇦🇪_阿拉伯联合酋长国丨yoyapai.com
   - 🇸🇮斯洛文尼亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com
   - 🇹🇭TH泰国丨yoyapai.com (2)
   - 🇰🇷KR韩国丨yoyapai.com
   - 🇱🇻LV拉脱维亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇨🇦CA加拿大丨yoyapai.com (2)
   - 🇹🇷TR土耳其丨yoyapai.com
   - 🇮🇳IN印度丨yoyapai.com
   - 🇳🇴NO挪威丨yoyapai.com
   - 🇹🇼TW臺灣丨yoyapai.com
   - 🇰🇷KR韩國丨yoyapai.com
-  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
   - 🇸🇬SG新加坡丨yoyapai.com
   - 🇻🇳VN越南丨yoyapai.com
   - 🇸🇬SG新加坡丨yoyapai.com (2)
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com (41)
   - ❓未知丨yoyapai.com (42)
   - 🇩🇪DE德国
   - 🇩🇪DE德国 (2)
   - ❓未知丨yoyapai.com (43)
-  - 🇩🇪DE德国丨yoyapai.com (9)
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (44)
-  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇩🇪DE德国丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (45)
   - ❓未知丨yoyapai.com (46)
   - ❓未知丨yoyapai.com (47)
+  - ❓未知丨yoyapai.com (48)
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇦🇪AE阿联酋丨yoyapai.com
+  - ❓未知丨yoyapai.com (49)
+  - ❓未知丨yoyapai.com (50)
+  - 🇰🇷KR韩国
+  - ❓未知丨yoyapai.com (51)
+  - ❓未知丨yoyapai.com (52)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (4)
   type: select
 - name: 🎯 全球直连
   proxies:
@@ -3662,85 +4206,92 @@ proxy-groups:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 🇨🇦CA加拿大丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
   - ❓未知丨yoyapai.com
   - 🇬🇧GB英国丨yoyapai.com
+  - 🇬🇧GB英国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (2)
+  - 🇩🇪DE德国丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
-  - 🇩🇪DE德国丨yoyapai.com
+  - 🇩🇪DE德国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (4)
+  - 🇳🇱NL荷兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
-  - 🇩🇪DE德国丨yoyapai.com (2)
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (4)
-  - 🇩🇪DE德国丨yoyapai.com (3)
-  - 🇬🇧GB英国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (8)
-  - 🇬🇧GB英国丨yoyapai.com (3)
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
-  - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹IT意大利丨yoyapai.com (8)
-  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (4)
-  - ❓未知丨yoyapai.com (13)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹IT意大利丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (7)
+  - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (9)
+  - 🇮🇹IT意大利丨yoyapai.com (8)
+  - ❓未知丨yoyapai.com (10)
   - 🇮🇹IT意大利丨yoyapai.com (9)
+  - ❓未知丨yoyapai.com (11)
+  - 🇳🇿NZ新西兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (12)
+  - ❓未知丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (14)
-  - 🇦🇪AE阿联酋丨yoyapai.com
   - ❓未知丨yoyapai.com (15)
   - 🇮🇹IT意大利丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (18)
-  - 🇮🇹IT意大利丨yoyapai.com (11)
+  - 🇮🇹IT意大利丨yoyapai.com (12)
+  - 🇩🇪DE德国丨yoyapai.com (5)
   - ❓未知丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (20)
   - ❓未知丨yoyapai.com (21)
+  - 🇮🇹IT意大利丨yoyapai.com (13)
+  - 🇮🇹IT意大利丨yoyapai.com (14)
+  - 🇮🇹IT意大利丨yoyapai.com (15)
   - ❓未知丨yoyapai.com (22)
   - ❓未知丨yoyapai.com (23)
+  - 🇮🇹IT意大利丨yoyapai.com (16)
+  - 🇮🇹IT意大利丨yoyapai.com (17)
+  - 🇩🇪DE德国丨yoyapai.com (6)
+  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (24)
-  - 🇩🇪DE德国丨yoyapai.com (5)
-  - 🇮🇹IT意大利丨yoyapai.com (12)
-  - 🇮🇹IT意大利丨yoyapai.com (13)
   - ❓未知丨yoyapai.com (25)
   - ❓未知丨yoyapai.com (26)
   - ❓未知丨yoyapai.com (27)
-  - 🇮🇹IT意大利丨yoyapai.com (14)
-  - 🇳🇿NZ新西兰丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (15)
-  - 🇮🇹IT意大利丨yoyapai.com (16)
   - ❓未知丨yoyapai.com (28)
+  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (29)
-  - 🇮🇹IT意大利丨yoyapai.com (17)
   - ❓未知丨yoyapai.com (30)
-  - 🇮🇹IT意大利丨yoyapai.com (18)
   - ❓未知丨yoyapai.com (31)
+  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇮🇹IT意大利丨yoyapai.com (21)
   - ❓未知丨yoyapai.com (32)
+  - ❓未知丨yoyapai.com (33)
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - 🇬🇧GB英国丨yoyapai.com (3)
   - FR法國丨yoyapai.com
   - FR法國丨yoyapai.com (2)
   - FR法國丨yoyapai.com (3)
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (33)
+  - ❓未知丨yoyapai.com (34)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com (7)
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - 🇪🇪EE爱沙尼亚丨yoyapai.com
-  - 🇫🇮FI芬兰丨yoyapai.com
-  - ❓未知丨yoyapai.com (34)
+  - 🇩🇪DE德国丨yoyapai.com (8)
   - 🇳🇱NL荷兰丨yoyapai.com (3)
   - 🇳🇱NL荷兰丨yoyapai.com (4)
+  - 🇪🇪EE爱沙尼亚丨yoyapai.com
+  - 🇫🇮FI芬兰丨yoyapai.com
+  - ❓未知丨yoyapai.com (35)
+  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   - 🇺🇸US美國丨yoyapai.com (2)
   - 🇺🇸 US美國丨yoyapai.com
   - 🇺🇸 US美國丨yoyapai.com (2)
@@ -3753,19 +4304,24 @@ proxy-groups:
   - 🇺🇸US美國丨yoyapai.com (8)
   - FR法國丨yoyapai.com (4)
   - 🇺🇸US美國丨yoyapai.com (9)
-  - 🇭🇰HK香港丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (2)
   - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇯🇵JP日本節點丨yoyapai.com
+  - 🇯🇵JP日本節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
   - 🇺🇸 美國節點丨yoyapai.com
   - 🇿🇦 南非丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇲🇽MX墨西哥
+  - 🇩🇪德國丨yoyapai.com
+  - 🇹🇷土耳其丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com
   - 🇷🇺_RU俄羅斯丨yoyapai.com (2)
@@ -3773,30 +4329,37 @@ proxy-groups:
   - 🇮🇷_IR伊朗丨yoyapai.com
   - 🇺🇸_US美國丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com
+  - 🇮🇷 伊朗丨yoyapai.com
   - 🇨🇦加拿大丨yoyapai.com
   - 🇮🇷 IR伊朗丨yoyapai.com
+  - 🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.com
+  - 🇨🇿 捷克丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com
   - 🇹🇭 Thailand泰国丨yoyapai.com
   - ❓免費節點丨yoyapai.com
-  - ❓未知丨yoyapai.com (35)
+  - ❓未知丨yoyapai.com (36)
   - 🗽🇺🇸美國CloudFlare节点丨yoyapai.com
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com (2)
   - 🇹🇭TH泰国丨yoyapai.com
   - 🇩🇪DE德國丨yoyapai.com
-  - ❓未知丨yoyapai.com (36)
+  - ❓未知丨yoyapai.com (37)
   - 🇺🇸US美國丨yoyapai.com (10)
   - 🇺🇸US美國丨yoyapai.com (11)
   - 🇫🇮FI芬兰丨yoyapai.com (2)
   - 🇫🇮FI芬兰丨yoyapai.com (3)
   - 🇱🇰LK斯里兰卡丨yoyapai.com
   - 🇹🇭TH泰国
-  - ❓未知丨yoyapai.com (37)
   - ❓未知丨yoyapai.com (38)
   - ❓未知丨yoyapai.com (39)
   - ❓未知丨yoyapai.com (40)
+  - ❓未知丨yoyapai.com (41)
   - 🇪🇪EE爱沙尼亚丨yoyapai.com (2)
-  - 🇷🇺RU俄罗斯丨yoyapai.com
+  - 🇷🇺RU俄罗斯丨yoyapai.com (2)
   - 🇨🇭瑞士丨yoyapai.com
   - 🇺🇸美国丨yoyapai.com
-  - 🇩🇪DE德国丨yoyapai.com (8)
+  - 🇩🇪DE德国丨yoyapai.com (9)
   - 🇲🇩MD摩尔多瓦丨yoyapai.com
   - 🇨🇿CZ捷克丨yoyapai.com
   - 🇰🇿KZ哈萨克斯坦丨yoyapai.com
@@ -3807,10 +4370,10 @@ proxy-groups:
   - 🇸🇬 SG新加坡
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇯🇵JP日本丨yoyapai.com (3)
-  - 🇭🇰HK香港丨yoyapai.com (4)
   - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
   - 美國丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
   - 🇺🇦烏克蘭丨yoyapai.com
   - 🇮🇷_IR_伊朗
   - 🇬🇷 希腊丨yoyapai.com
@@ -3818,40 +4381,49 @@ proxy-groups:
   - GB英國丨yoyapai.com
   - 土耳其丨yoyapai.com
   - 🇨🇴CO哥倫比亞丨yoyapai.com
-  - 🇹🇭TH泰國丨yoyapai.com
+  - 🇹🇭TH泰國丨yoyapai.com (2)
   - JP日本丨yoyapai.com
   - 🇦🇪_阿拉伯联合酋长国丨yoyapai.com
   - 🇸🇮斯洛文尼亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com
   - 🇹🇭TH泰国丨yoyapai.com (2)
   - 🇰🇷KR韩国丨yoyapai.com
   - 🇱🇻LV拉脱维亚丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇨🇦CA加拿大丨yoyapai.com (2)
   - 🇹🇷TR土耳其丨yoyapai.com
   - 🇮🇳IN印度丨yoyapai.com
   - 🇳🇴NO挪威丨yoyapai.com
   - 🇹🇼TW臺灣丨yoyapai.com
   - 🇰🇷KR韩國丨yoyapai.com
-  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
   - 🇸🇬SG新加坡丨yoyapai.com
   - 🇻🇳VN越南丨yoyapai.com
   - 🇸🇬SG新加坡丨yoyapai.com (2)
   - 🇨🇦CA加拿大
-  - ❓未知丨yoyapai.com (41)
   - ❓未知丨yoyapai.com (42)
   - 🇩🇪DE德国
   - 🇩🇪DE德国 (2)
   - ❓未知丨yoyapai.com (43)
-  - 🇩🇪DE德国丨yoyapai.com (9)
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 🇮🇹IT意大利丨yoyapai.com (19)
   - ❓未知丨yoyapai.com (44)
-  - 🇮🇹IT意大利丨yoyapai.com (20)
+  - 🇩🇪DE德国丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (3)
   - ❓未知丨yoyapai.com (45)
   - ❓未知丨yoyapai.com (46)
   - ❓未知丨yoyapai.com (47)
+  - ❓未知丨yoyapai.com (48)
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇳🇱NL荷兰丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (3)
+  - 🇦🇪AE阿联酋丨yoyapai.com
+  - ❓未知丨yoyapai.com (49)
+  - ❓未知丨yoyapai.com (50)
+  - 🇰🇷KR韩国
+  - ❓未知丨yoyapai.com (51)
+  - ❓未知丨yoyapai.com (52)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (4)
   type: select
 rule-providers:
   Apple:
